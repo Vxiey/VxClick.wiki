@@ -76,7 +76,7 @@ cargo run --release -- benchmark --cps 500 --seconds 10 --button left
 cargo run --release -- benchmark --cps 2000 --seconds 10 --button left
 ```
 
-Use [regression-checklist.md](regression-checklist) before treating a timing/input change as finished.
+Use [regression-checklist.md](Regression-Checklist) before treating a timing/input change as finished.
 
 ## Hot-path rules
 

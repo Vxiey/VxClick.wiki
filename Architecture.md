@@ -105,7 +105,7 @@ Stores a schema-versioned profile document in the application config directory a
 
 ### `diagnostics.rs`
 
-Local diagnostics, panic capture and performance logging. See [Diagnostics](diagnostics).
+Local diagnostics, panic capture and performance logging. See [Diagnostics](Diagnostics).
 
 ### `updater.rs`
 

@@ -104,4 +104,4 @@ The desktop app contains Dashboard, Auto Clicker, Macros, Key Remap, Profiles an
 
 The basic desktop clicker path is native and functional: the UI sends target CPS and mouse button to the Tauri backend, which starts a dedicated Rust precision worker.
 
-Some advanced controls are not fully connected to the worker yet. Check [Feature status](features) before relying on a UI option in automation.
+Some advanced controls are not fully connected to the worker yet. Check [Feature status](Feature-Status) before relying on a UI option in automation.
